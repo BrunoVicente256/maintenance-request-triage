@@ -1,0 +1,28 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ficheiros auxiliares do sistema
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+Desktop.ini
+
+# Configurações locais e credenciais
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+
+# Ficheiros temporários
+*.tmp
+*.bak
+~$*
