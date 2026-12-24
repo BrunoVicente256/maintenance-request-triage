@@ -129,8 +129,8 @@ Foi utilizado o ChatGPT para apoiar a compreensão do enunciado,
 a estruturação do notebook, a programação, a depuração e a revisão
 das interpretações.
 
-Foi utilizado o Claude para escrever o código e os textos das secções
-do notebook e rever o estado do projeto.
+Foi utilizado o Claude para desenvolver o
+notebook e rever o estado do projeto.
 
 As sugestões incorporadas foram verificadas através da execução das
 células, inspeção das saídas e comparação dos cálculos das métricas com
