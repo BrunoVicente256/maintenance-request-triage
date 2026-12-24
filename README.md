@@ -45,12 +45,30 @@ não são utilizados como atributos de entrada.
 - [x] Preparação dos dados através de pipelines.
 - [x] Avaliação de três referências simples.
 - [x] Treino de seis configurações e comparação com limiar 0,50.
-- [ ] Comparação dos cinco limiares na validação.
-- [ ] Seleção final e análise de erros.
-- [ ] Ajuste em treino + validação e avaliação final.
-- [ ] Relatório e revisão da reprodutibilidade.
+- [x] Comparação dos cinco limiares na validação.
+- [x] Seleção final e análise de erros.
+- [x] Ajuste em treino + validação e avaliação final.
+- [ ] Relatório.
+- [ ] Revisão da reprodutibilidade e entrega (ZIP).
 
-Os resultados atuais são preliminares.
+## Resultados
+
+A solução selecionada na validação foi a Random Forest RF2
+(300 árvores, profundidade máxima 6) com limiar 0,20.
+
+| Métrica | Validação | Teste |
+|---|---:|---:|
+| Custo médio | 0,558 | 0,537 |
+| Recall | 0,735 | 0,782 |
+| Precision | 0,376 | 0,372 |
+| F1 | 0,498 | 0,504 |
+| Taxa de sinalização | 0,478 | 0,515 |
+| Falsos negativos | 39 | 32 |
+| Falsos positivos | 179 | 194 |
+
+O modelo deteta a maioria das urgências, mas produz muitos falsos
+alarmes, pelo que a triagem humana continua a ser necessária.
+
 O MLP2 atingiu 1 000 iterações sem satisfazer o critério de convergência;
 o aviso está registado no notebook.
 
@@ -111,9 +129,12 @@ Foi utilizado o ChatGPT para apoiar a compreensão do enunciado,
 a estruturação do notebook, a programação, a depuração e a revisão
 das interpretações.
 
-Foram incorporadas sugestões de código e texto, verificadas através
-da execução das células, inspeção das saídas e comparação dos cálculos
-das métricas com o exemplo do enunciado.
+Foi utilizado o Claude para escrever o código e os textos das secções
+do notebook e rever o estado do projeto.
+
+As sugestões incorporadas foram verificadas através da execução das
+células, inspeção das saídas e comparação dos cálculos das métricas com
+o exemplo do enunciado.
 
 O grupo é responsável pela revisão, correção e compreensão do trabalho.
 Esta declaração será atualizada de acordo com a utilização efetiva.
@@ -121,5 +142,5 @@ Esta declaração será atualizada de acordo com a utilização efetiva.
 ## Documentação
 
 Os requisitos e o protocolo experimental encontram-se nos enunciados
-da pasta `docs/`. O projeto encontra-se em desenvolvimento e não foi
+da pasta `docs/`. O projeto é académico e não foi
 validado para utilização operacional.
