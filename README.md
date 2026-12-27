@@ -27,6 +27,7 @@ Projeto final da unidade curricular **Inteligência Artificial**, Universidade d
 - [Limitações](#limitações)
 - [Utilização de IA](#utilização-de-ia)
 - [Documentação](#documentação)
+- [Licença](#licença)
 
 ---
 
@@ -181,6 +182,7 @@ O modelo final é treinado e avaliado durante a execução, sem ficheiros auxili
 │   ├── Project_Assignment_EN.pdf      Enunciado em inglês
 │   └── imagens/                       Figuras do notebook e selos deste README
 ├── requirements.txt                   Versões das bibliotecas
+├── LICENSE                            Licença MIT do código
 └── README.md
 ```
 
@@ -205,3 +207,7 @@ Depois de o projeto estar feito, usámos também estas ferramentas numa revisão
 - [Enunciado do projeto](docs/Enunciado_Projeto.pdf) ([versão em inglês](docs/Project_Assignment_EN.pdf))
 - [scikit-learn: prevenção de fuga de informação](https://scikit-learn.org/stable/common_pitfalls.html)
 - [scikit-learn: escolha do limiar de decisão](https://scikit-learn.org/stable/modules/classification_threshold.html)
+
+## Licença
+
+O código e os textos do grupo são distribuídos sob a licença [MIT](LICENSE). Os dados da pasta `dados/` e os enunciados em `docs/` foram fornecidos pela docente e não estão abrangidos por esta licença.
