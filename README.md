@@ -196,7 +196,7 @@ O modelo final é treinado e avaliado durante a execução, sem ficheiros auxili
 
 O projeto foi desenvolvido pelo grupo. Usámos o **ChatGPT** e o **Claude** como apoio na compreensão do enunciado, na estrutura do notebook, na programação, na depuração e na revisão das interpretações.
 
-Incorporámos sugestões de código e de texto no notebook e neste README. Serviram de ponto de partida e foram adaptadas ao nosso raciocínio e à nossa forma de programar. As decisões do trabalho, como a preparação dos dados, as configurações comparadas e a solução final, são da responsabilidade do grupo e estão justificadas no notebook.
+Incorporámos sugestões de código e de texto no notebook. Serviram de ponto de partida e foram adaptadas ao nosso raciocínio e à nossa forma de programar. As decisões do trabalho, como a preparação dos dados, as configurações comparadas e a solução final, são da responsabilidade do grupo e estão justificadas no notebook.
 
 Depois de o projeto estar feito, usámos também estas ferramentas numa revisão final. Serviu para verificar o trabalho e melhorar as conclusões e a execução das ideias que já tínhamos decidido, sem alterar os modelos nem a solução escolhida. Confirmámos os resultados executando o notebook de início a fim e comparando o cálculo das métricas com o exemplo do Anexo A do enunciado.
 
