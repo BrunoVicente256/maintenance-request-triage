@@ -1,0 +1,6 @@
+# Fins de linha consistentes entre Windows, Linux e macOS
+* text=auto
+
+# Ficheiros binários
+*.pdf binary
+*.png binary
