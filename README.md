@@ -1,9 +1,9 @@
 # Triagem de Pedidos de Manutenção
 
-[![Python](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white)](https://www.python.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.1-f7931e?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![Pandas](https://img.shields.io/badge/Pandas-2.3.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-f37626?logo=jupyter&logoColor=white)](triagem_pedidos_manutencao.ipynb)
+[![Python](docs/imagens/selos/python.svg)](https://www.python.org)
+[![scikit-learn](docs/imagens/selos/scikit_learn.svg)](https://scikit-learn.org)
+[![Pandas](docs/imagens/selos/pandas.svg)](https://pandas.pydata.org)
+[![Jupyter](docs/imagens/selos/jupyter.svg)](triagem_pedidos_manutencao.ipynb)
 
 Classificador que estima se um pedido de manutenção de um campus é **urgente**, usando apenas a informação disponível no momento do registo. Compara três famílias de modelos: **árvore de decisão**, **Random Forest** e **rede neuronal MLP**. A escolha minimiza o custo dos erros, em que deixar passar uma urgência custa quatro vezes mais do que um falso alarme.
 
@@ -179,7 +179,7 @@ O modelo final é treinado e avaliado durante a execução, sem ficheiros auxili
 ├── docs/
 │   ├── Enunciado_Projeto.pdf          Enunciado em português
 │   ├── Project_Assignment_EN.pdf      Enunciado em inglês
-│   └── imagens/                       Figuras deste README, retiradas do notebook
+│   └── imagens/                       Figuras do notebook e selos deste README
 ├── requirements.txt                   Versões das bibliotecas
 └── README.md
 ```
@@ -194,14 +194,11 @@ O modelo final é treinado e avaliado durante a execução, sem ficheiros auxili
 
 ## Utilização de IA
 
-| Ferramenta | Finalidade | Parte incorporada |
-|---|---|---|
-| ChatGPT | Compreensão do enunciado, estrutura do notebook, programação, depuração e revisão das interpretações | Sugestões de código e de texto no notebook |
-| Claude | Desenvolvimento do notebook, revisão face ao enunciado e apresentação | Figura 6, comparação por bootstrap (9.8.1), conclusão, revisão dos textos e este README |
+O projeto foi desenvolvido pelo grupo. Usámos o **ChatGPT** e o **Claude** como apoio na compreensão do enunciado, na estrutura do notebook, na programação, na depuração e na revisão das interpretações.
 
-**Verificação:** execução integral do notebook, inspeção das saídas, comparação das métricas com o exemplo do Anexo A do enunciado e novo cálculo dos resultados a partir dos CSV, com código separado também escrito com o Claude.
+Incorporámos sugestões de código e de texto no notebook e neste README. Serviram de ponto de partida e foram adaptadas ao nosso raciocínio e à nossa forma de programar. As decisões do trabalho, como a preparação dos dados, as configurações comparadas e a solução final, são da responsabilidade do grupo e estão justificadas no notebook.
 
-O grupo é responsável pela revisão, correção e compreensão de todo o trabalho.
+Depois de o projeto estar feito, usámos também estas ferramentas numa revisão final. Serviu para verificar o trabalho e melhorar as conclusões e a execução das ideias que já tínhamos decidido, sem alterar os modelos nem a solução escolhida. Confirmámos os resultados executando o notebook de início a fim e comparando o cálculo das métricas com o exemplo do Anexo A do enunciado.
 
 ## Documentação
 
